@@ -1,43 +1,45 @@
 # 币安事件地平线
 
-- 生成时间：2026-11-29T01:26:32.239184+00:00
+- 生成时间：2026-11-29T09:05:06.213259+00:00
 - 市场相位：高热分歧
 - 相位摘要：注意力先跑，资金确认跟得不够，容易出现热度先行的分歧行情。
 
 ## 信号星图
-- 社媒引力场 | 强度 50.4 | 资产：BTC、USD1、ETH、BNB
-- 官方催化带 | 强度 50.2 | 资产：BTC、ETH、AKE、ZERO
-- Launchpad 迷因团 | 强度 42.4 | 资产：USD1、ZERO、PORTAL、FAUCET
-- 聪明钱跃迁层 | 强度 39.3 | 资产：USD1、ZERO、FAUCET、艾斯
-- Alpha 前沿层 | 强度 38.3 | 资产：AKE、EVAA、TAG、O
-- 杠杆热层 | 强度 30.0 | 资产：CFG、WCT
+- 官方催化带 | 强度 51.1 | 资产：BTC、ETH、BNB、ESP
+- 社媒引力场 | 强度 50.5 | 资产：BTC、ETH、BNB、VVV
+- Alpha 前沿层 | 强度 38.9 | 资产：VVV、TAG、EVAA、LAB
+- 杠杆热层 | 强度 38.4 | 资产：ESP、THE、MMT、ACE
+- Launchpad 迷因团 | 强度 35.4 | 资产：THE、PORTAL、NELSON、ACE
+- 聪明钱跃迁层 | 强度 31.1 | 资产：NELSON、BIBI、八仙、GOAT
 
 ## 场景引擎
 - BTC 点火突破窗 | Official Ignition | 窗口 6h-24h | 触发：新增配套产品、现货承接或公告后二次流动性扩散出现。
-- CFG 杠杆挤压带 | Leverage Expansion | 窗口 3h-12h | 触发：资金费率和 5 分钟持仓继续共振，价格保持强势不回吐。
-- USD1 聪明钱跟随窗 | Smart Money Follow-Through | 窗口 6h-24h | 触发：信号数量增加或流入重新放大，价格不跌回触发前区间。
-- AKE Alpha 先行扩散 | Alpha Frontier Expansion | 窗口 12h-24h | 触发：Alpha 交易强度延续，并向更主流交易层扩散。
+- ESP 杠杆挤压带 | Leverage Expansion | 窗口 3h-12h | 触发：资金费率和 5 分钟持仓继续共振，价格保持强势不回吐。
+- NELSON 聪明钱跟随窗 | Smart Money Follow-Through | 窗口 6h-24h | 触发：信号数量增加或流入重新放大，价格不跌回触发前区间。
+- VVV Alpha 先行扩散 | Alpha Frontier Expansion | 窗口 12h-24h | 触发：Alpha 交易强度延续，并向更主流交易层扩散。
 
 ## 引力预警
-- REVOKEMSGPATCHER | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
+- 币安人生模拟 | Medium | 链上风险或标签风险偏高；存在洗盘类风险标记
 - VIOR | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
+- MMT | Medium | 合约杠杆热度偏高
+- THE | Medium | 合约杠杆热度偏高
 - CFG | Medium | 合约杠杆热度偏高
 
 ## 优先观察轨道
 - BTC | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
-- USD1 | Core Orbit | 聪明钱或信号确认偏强；社媒热度已形成外部引力
 - ETH | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
-- AKE | Catalyst Orbit | 官方催化已入场；Alpha 前沿强度高
-- ZERO | Catalyst Orbit | 官方催化已入场；聪明钱或信号确认偏强
 - BNB | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
-- PORTAL | Core Orbit | 社媒热度已形成外部引力
-- EVAA | Frontier Orbit | Alpha 前沿强度高
+- ESP | Catalyst Orbit | 官方催化已入场；合约热度明显抬升
+- VVV | Frontier Orbit | Alpha 前沿强度高
+- ERA | Catalyst Orbit | 官方催化已入场
+- TAG | Frontier Orbit | Alpha 前沿强度高
+- AKE | Catalyst Orbit | 官方催化已入场
 
 ## 聚焦资产
 - BTC | BTC 当前位于 Spec 级观测轨道
 - 摘要：官方催化已入场；社媒热度已形成外部引力
 
 ## 广播封包
-- 标题：高热分歧 | 社媒引力场 监测摘要
-- X：币安事件地平线最新监测：当前市场处于 高热分歧 阶段，主导驱动为 社媒引力场，优先跟踪资产为 BTC，首要风险关注 REVOKEMSGPATCHER。
-- Square：币安事件地平线基于现货、合约、Alpha、社媒热度、聪明钱与官方公告等多源数据，对当前市场阶段、重点驱动、优先跟踪资产与风险暴露进行统一整理。 当前阶段为「高热分歧」，主导驱动为「社媒引力场」，优先跟踪资产为 BTC。 若后续继续出现承接增强与信号扩散，相关场景的关注优先级将进一步提升。
+- 标题：高热分歧 | 官方催化带 监测摘要
+- X：币安事件地平线最新监测：当前市场处于 高热分歧 阶段，主导驱动为 官方催化带，优先跟踪资产为 BTC，首要风险关注 币安人生模拟。
+- Square：币安事件地平线基于现货、合约、Alpha、社媒热度、聪明钱与官方公告等多源数据，对当前市场阶段、重点驱动、优先跟踪资产与风险暴露进行统一整理。 当前阶段为「高热分歧」，主导驱动为「官方催化带」，优先跟踪资产为 BTC。 若后续继续出现承接增强与信号扩散，相关场景的关注优先级将进一步提升。
