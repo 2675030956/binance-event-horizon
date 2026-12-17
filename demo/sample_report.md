@@ -1,41 +1,41 @@
 # 币安事件地平线
 
-- 生成时间：2026-12-16T22:23:49.074545+00:00
+- 生成时间：2026-12-17T02:36:57.128792+00:00
 - 市场相位：高热分歧
 - 相位摘要：注意力先跑，资金确认跟得不够，容易出现热度先行的分歧行情。
 
 ## 信号星图
-- 官方催化带 | 强度 40.0 | 资产：BTC、BNB、ETH、USDC
-- 社媒引力场 | 强度 38.6 | 资产：BTC、BNB、ETH、PNUT
-- Alpha 前沿层 | 强度 34.8 | 资产：O、BASED、POWER、IDOL
-- 杠杆热层 | 强度 33.9 | 资产：VTHO、ARK、BARD、CLO
-- Launchpad 迷因团 | 强度 27.5 | 资产：PNUT、ADAM、MU、SOXLB
-- 聪明钱跃迁层 | 强度 22.8 | 资产：ADAM、SATOSHI、奶蛙、SORKINCOIN
+- 官方催化带 | 强度 38.1 | 资产：BTC、ETH、BNB、USDC
+- Alpha 前沿层 | 强度 34.5 | 资产：POWER、BASED、O、PUMP
+- 社媒引力场 | 强度 34.1 | 资产：BTC、ETH、PNUT、SOL
+- 杠杆热层 | 强度 33.4 | 资产：VTHO
+- Launchpad 迷因团 | 强度 25.8 | 资产：PNUT、MU、SOXLB、ENERGY
+- 聪明钱跃迁层 | 强度 12.2 | 资产：ADS、TECH、SORKINCOIN、ACHI
 
 ## 场景引擎
 - BNB 点火突破窗 | Official Ignition | 窗口 6h-24h | 触发：新增配套产品、现货承接或公告后二次流动性扩散出现。
 - VTHO 杠杆挤压带 | Leverage Expansion | 窗口 3h-12h | 触发：资金费率和 5 分钟持仓继续共振，价格保持强势不回吐。
-- ADAM 聪明钱跟随窗 | Smart Money Follow-Through | 窗口 6h-24h | 触发：信号数量增加或流入重新放大，价格不跌回触发前区间。
-- O Alpha 先行扩散 | Alpha Frontier Expansion | 窗口 12h-24h | 触发：Alpha 交易强度延续，并向更主流交易层扩散。
+- ADS 聪明钱跟随窗 | Smart Money Follow-Through | 窗口 6h-24h | 触发：信号数量增加或流入重新放大，价格不跌回触发前区间。
+- POWER Alpha 先行扩散 | Alpha Frontier Expansion | 窗口 12h-24h | 触发：Alpha 交易强度延续，并向更主流交易层扩散。
 
 ## 引力预警
 - PHAROS | Medium | 链上风险或标签风险偏高
-- GALAXYCOIN | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
-- QUADRA | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
 - ACHI | Medium | 链上风险或标签风险偏高；存在洗盘类风险标记
-- SOYJAK | Medium | 链上风险或标签风险偏高；存在洗盘类风险标记
+- GALAXYCOIN | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
 - ACR | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
+- AEON | Medium | 链上风险或标签风险偏高
+- BASEMINI | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
 - VVV | Medium | 链上风险或标签风险偏高
-- CTR | Medium | 链上风险或标签风险偏高
+- SKR | Medium | 链上风险或标签风险偏高
 
 ## 优先观察轨道
 - BTC | Core Orbit | 社媒热度已形成外部引力
-- BNB | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
 - ETH | Core Orbit | 社媒热度已形成外部引力
+- BNB | Catalyst Orbit | 官方催化已入场
 - USDC | Catalyst Orbit | 官方催化已入场
-- O | Frontier Orbit | Alpha 前沿强度高
-- BASED | Frontier Orbit | Alpha 前沿强度高
 - POWER | Frontier Orbit | Alpha 前沿强度高
+- BASED | Frontier Orbit | Alpha 前沿强度高
+- O | Frontier Orbit | Alpha 前沿强度高
 - VTHO | Volatility Orbit | 合约热度明显抬升
 
 ## 聚焦资产
