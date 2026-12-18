@@ -1,42 +1,37 @@
 # 币安事件地平线
 
-- 生成时间：2026-12-18T08:24:51.241789+00:00
+- 生成时间：2026-12-18T15:10:22.485152+00:00
 - 市场相位：高热分歧
 - 相位摘要：注意力先跑，资金确认跟得不够，容易出现热度先行的分歧行情。
 
 ## 信号星图
-- 官方催化带 | 强度 45.8 | 资产：BTC、ETH、QQQ、MON
-- 社媒引力场 | 强度 44.6 | 资产：BTC、ETH、QQQ、MRNA
-- 杠杆热层 | 强度 37.3 | 资产：EGLD
-- Launchpad 迷因团 | 强度 35.7 | 资产：QQQ、EGLD、MRNA、MU
-- Alpha 前沿层 | 强度 35.2 | 资产：CAP、O、CLO、STRN
-- 聪明钱跃迁层 | 强度 14.9 | 资产：CLANK、PIXEL、TRENCHES、C
+- 官方催化带 | 强度 49.0 | 资产：BTC、ETH、BNB、QQQ
+- 社媒引力场 | 强度 49.0 | 资产：BTC、ETH、BNB、QQQ
+- 杠杆热层 | 强度 42.3 | 资产：O、EGLD
+- Alpha 前沿层 | 强度 38.7 | 资产：O、CLO、POWER、BLESS
+- Launchpad 迷因团 | 强度 35.7 | 资产：QQQ、EGLD、MU、ANT
+- 聪明钱跃迁层 | 强度 30.6 | 资产：ZEC、ANON、BUNKER、OLLIE
 
 ## 场景引擎
 - BTC 点火突破窗 | Official Ignition | 窗口 6h-24h | 触发：新增配套产品、现货承接或公告后二次流动性扩散出现。
-- EGLD 杠杆挤压带 | Leverage Expansion | 窗口 3h-12h | 触发：资金费率和 5 分钟持仓继续共振，价格保持强势不回吐。
-- CLANK 聪明钱跟随窗 | Smart Money Follow-Through | 窗口 6h-24h | 触发：信号数量增加或流入重新放大，价格不跌回触发前区间。
-- CAP Alpha 先行扩散 | Alpha Frontier Expansion | 窗口 12h-24h | 触发：Alpha 交易强度延续，并向更主流交易层扩散。
+- O 杠杆挤压带 | Leverage Expansion | 窗口 3h-12h | 触发：资金费率和 5 分钟持仓继续共振，价格保持强势不回吐。
+- ZEC 聪明钱跟随窗 | Smart Money Follow-Through | 窗口 6h-24h | 触发：信号数量增加或流入重新放大，价格不跌回触发前区间。
+- CLO Alpha 先行扩散 | Alpha Frontier Expansion | 窗口 12h-24h | 触发：Alpha 交易强度延续，并向更主流交易层扩散。
 
 ## 引力预警
-- 善绵绵 | Medium | 链上风险或标签风险偏高；存在洗盘类风险标记
-- E | Medium | 链上风险或标签风险偏高；流动性偏薄
-- WILD | Medium | 链上风险或标签风险偏高；流动性偏薄
+- 善绵绵 | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
 - EGLD | Medium | 合约杠杆热度偏高
-- ARX | Medium | 链上风险或标签风险偏高
-- C | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
-- ACR | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
-- ABR | Medium | 链上风险或标签风险偏高；流动性偏薄；存在洗盘类风险标记
+- O | Medium | 合约杠杆热度偏高
 
 ## 优先观察轨道
 - BTC | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
 - ETH | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
+- O | Volatility Orbit | 合约热度明显抬升；Alpha 前沿强度高
+- BNB | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
 - QQQ | Catalyst Orbit | 官方催化已入场；社媒热度已形成外部引力
+- ZEC | Core Orbit | 聪明钱或信号确认偏强；社媒热度已形成外部引力
 - MON | Catalyst Orbit | 官方催化已入场
-- BNB | Catalyst Orbit | 官方催化已入场
-- EGLD | Volatility Orbit | 合约热度明显抬升
-- CAP | Frontier Orbit | Alpha 前沿强度高
-- TQQQ | Catalyst Orbit | 官方催化已入场
+- CLO | Frontier Orbit | Alpha 前沿强度高
 
 ## 聚焦资产
 - BTC | BTC 当前位于 Spec 级观测轨道
